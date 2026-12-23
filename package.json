@@ -1,0 +1,14 @@
+{
+  "name": "prolacksite",
+  "description": "Prolack Studio GbR · Autolackierung und Karosserie in Mülheim an der Ruhr",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --env-file-if-exists=.env --watch server.js",
+    "test": "node --test",
+    "inbox": "node --env-file-if-exists=.env scripts/inbox.js"
+  }
+}
